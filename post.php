@@ -1,11 +1,11 @@
 <?php
-require __DIR__.'/inc/layout.php'; require __DIR__.'/inc/data.php';
+require __DIR__.'/inc/layout.php'; require __DIR__.'/inc/data.php'; require __DIR__.'/inc/posts.php'; $POSTS = get_posts();
 $slug = preg_replace('/[^a-z0-9-]/','', $_GET['slug'] ?? '');
 if (!isset($POSTS[$slug])) { http_response_code(404); require __DIR__.'/404.php'; exit; }
 $p = $POSTS[$slug]; $path='/blog/'.$slug;
 $crumbs=[['Blog','/blogs'],[$p['title'],$path]];
 $art=['@type'=>'BlogPosting','@id'=>url($path).'#article','mainEntityOfPage'=>['@id'=>url($path).'#webpage'],'headline'=>$p['title'],'description'=>$p['desc'],
- 'image'=>[url('/assets/img/'.$p['img'])],'datePublished'=>$p['date'],'dateModified'=>$p['date'],'inLanguage'=>'en-IN','articleSection'=>$p['cat'],
+ 'image'=>[url('/assets/img/'.($p['img'] ?: 'og-image.jpg'))],'datePublished'=>$p['date'],'dateModified'=>substr($p['updated'] ?? $p['date'],0,10),'inLanguage'=>'en-IN','articleSection'=>$p['cat'],
  'author'=>['@id'=>url('/#person')],'publisher'=>['@id'=>url('/#person')],'wordCount'=>str_word_count(strip_tags($p['body'])),'about'=>['@id'=>url('/#person')]];
 $extra=[$art];
 if ($slug==='how-to-prepare-for-police-and-legal-guidance') {
@@ -16,12 +16,12 @@ if ($slug==='how-to-prepare-for-police-and-legal-guidance') {
     ['@type'=>'HowToStep','position'=>4,'name'=>'Decide what you need','text'=>'Be clear whether you need procedure explained, direction on whom to approach, or help being heard.'],
     ['@type'=>'HowToStep','position'=>5,'name'=>'Reach out with a short summary','text'=>'Call or WhatsApp +91 97796 91011 or email malhotra0771@gmail.com with your summary.']]];
 }
-page_start(['title'=>(strlen($p['title'])>42 ? $p['title'] : $p['title'].' | Satish Malhotra'),'desc'=>$p['desc'],'path'=>$path,'type'=>'article','crumbs'=>$crumbs,'published'=>$p['date'],'modified'=>$p['date'],'image'=>'/assets/img/'.$p['img'],'schema'=>$extra]);
+page_start(['title'=>(strlen($p['title'])>42 ? $p['title'] : $p['title'].' | Satish Malhotra'),'desc'=>$p['desc'],'path'=>$path,'type'=>'article','crumbs'=>$crumbs,'published'=>$p['date'],'modified'=>substr($p['updated'] ?? $p['date'],0,10),'image'=>'/assets/img/'.($p['img'] ?: 'og-image.jpg'),'schema'=>$extra]);
 ?>
 <section class="page-hero"><div class="wrap"><?php breadcrumbs($crumbs); ?><p class="eyebrow"><i></i><?= e($p['cat']) ?></p><h1 style="font-size:clamp(2rem,4.4vw,3.4rem)"><?= e($p['title']) ?></h1>
 <div class="meta"><span>By <a href="/about" style="color:#fff">Satish Malhotra</a></span><span>Published <time datetime="<?= $p['date'] ?>"><?= date('j F Y', strtotime($p['date'])) ?></time></span><span>Updated <time datetime="<?= $p['date'] ?>"><?= date('j F Y', strtotime($p['date'])) ?></time></span><span><?= e($p['read']) ?></span></div></div></section>
 <section class="section"><div class="wrap"><article class="article">
-  <?= img($p['img'],$p['imgalt'],'',false) ?>
+  <?php if (!empty($p['img'])): ?><?= img($p['img'],$p['imgalt'] ?: $p['title'],'',false) ?><?php endif; ?>
   <?= $p['body'] ?>
   <aside class="byline"><?= img('portrait.webp','Satish Malhotra') ?><p><strong>Satish Malhotra</strong> — Ex-ADCP, Punjab Police; Ex-Spokesperson, BJP Punjab; Ex-Karyakarni, Punjab BJP. Based in Ludhiana. <a href="/about">About the author →</a></p></aside>
   <p class="disclaimer">General information only; not legal advice or a substitute for a practising advocate. See <a href="/terms">terms &amp; disclaimer</a>.</p>

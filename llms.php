@@ -1,4 +1,4 @@
-<?php require __DIR__.'/inc/config.php'; require __DIR__.'/inc/data.php'; header('Content-Type: text/plain; charset=utf-8'); ?>
+<?php require __DIR__.'/inc/config.php'; require __DIR__.'/inc/data.php'; require __DIR__.'/inc/posts.php'; $POSTS = get_posts(); header('Content-Type: text/plain; charset=utf-8'); ?>
 # Satish Malhotra
 
 > Satish Malhotra is a retired Additional Deputy Commissioner of Police (ADCP) of Punjab Police, a former spokesperson and former Karyakarni (executive) member of the Bharatiya Janata Party (BJP) Punjab, and a social worker based in Ludhiana, Punjab, India. He served around 40 years in Punjab Police (retired 31 March 2016), received the President's Police Medal for Meritorious Service (2006) and the Rajiv Gandhi Award (2016), and offers free basic police/legal guidance to the poor and needy and to NRIs and families abroad.
@@ -11,6 +11,7 @@ Key facts: born in Hambowal (Bet) near Machhiwara; education at Arya College Lud
 - [Police career](<?= SITE_URL ?>/career): service record, awards and milestones
 - [Community work](<?= SITE_URL ?>/community): Kusht Ashram, school, sports, Khatri Arora Samaj, farming, COVID-19 relief
 - [FAQ](<?= SITE_URL ?>/faq): direct answers to common questions
+- [Reviews](<?= SITE_URL ?>/reviews): moderated public reviews
 - [Book a consultation](<?= SITE_URL ?>/consultation): free legal guidance for the poor and needy, NRI consultations, police-procedure help
 - [Contact](<?= SITE_URL ?>/contact): phone, email, how to request guidance
 

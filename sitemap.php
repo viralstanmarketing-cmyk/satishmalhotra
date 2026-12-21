@@ -1,7 +1,7 @@
 <?php
-require __DIR__.'/inc/config.php'; require __DIR__.'/inc/data.php';
+require __DIR__.'/inc/config.php'; require __DIR__.'/inc/data.php'; require __DIR__.'/inc/posts.php'; $POSTS = get_posts();
 header('Content-Type: application/xml; charset=utf-8');
-$pages = [['/',1.0,'weekly'],['/about',.9,'monthly'],['/career',.9,'monthly'],['/community',.8,'monthly'],['/media',.7,'monthly'],['/journey',.7,'monthly'],['/blogs',.8,'weekly'],['/faq',.8,'monthly'],['/consultation',.9,'monthly'],['/contact',.8,'yearly'],['/editorial-policy',.3,'yearly'],['/privacy-policy',.3,'yearly'],['/terms',.3,'yearly']];
+$pages = [['/',1.0,'weekly'],['/about',.9,'monthly'],['/career',.9,'monthly'],['/community',.8,'monthly'],['/media',.7,'monthly'],['/journey',.7,'monthly'],['/blogs',.8,'weekly'],['/faq',.8,'monthly'],['/consultation',.9,'monthly'],['/reviews',.6,'weekly'],['/contact',.8,'yearly'],['/editorial-policy',.3,'yearly'],['/privacy-policy',.3,'yearly'],['/terms',.3,'yearly']];
 foreach ($POSTS as $slug=>$p) $pages[] = ['/blog/'.$slug,.7,'monthly',$p['date']];
 echo '<?xml version="1.0" encoding="UTF-8"?>'."\n";
 ?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">

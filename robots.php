@@ -5,6 +5,8 @@
 User-agent: *
 Allow: /
 Disallow: /inc/
+Disallow: /admin
+Disallow: /enquiry
 Disallow: /router.php
 
 # Search engines

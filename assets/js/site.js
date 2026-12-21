@@ -23,9 +23,10 @@
     lb.addEventListener('click',function(e){if(e.target===lb)close()});
     document.addEventListener('keydown',function(e){if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1)});
   }
+  function save(d,k){try{d.append('kind',k);fetch('/enquiry',{method:'POST',body:d,keepalive:true})}catch(x){}}
   // contact form -> mailto
   var f=document.getElementById('enquiry');
-  if(f){f.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(f);
+  if(f){f.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(f);save(d,'contact');
     var body='Name: '+d.get('name')+'\nPhone/WhatsApp: '+d.get('phone')+'\nLocation: '+d.get('place')+'\nTopic: '+d.get('topic')+'\n\n'+d.get('msg');
     location.href='mailto:'+f.dataset.to+'?subject='+encodeURIComponent('Website enquiry – '+d.get('topic'))+'&body='+encodeURIComponent(body)})}
 })();
@@ -49,7 +50,7 @@
     document.querySelectorAll('[data-pick]').forEach(function(a){a.addEventListener('click',function(){var s=cf.querySelector('[name=type]');[].forEach.call(s.options,function(o){if(o.text.replace(/&/g,'&')===a.dataset.pick||o.text===a.dataset.pick)s.value=o.value})})});
     cf.querySelectorAll('[data-via]').forEach(function(b){b.addEventListener('click',function(){
       var d=new FormData(cf),err=document.getElementById('c-err');
-      if(!d.get('name').trim()||!d.get('phone').trim()||!d.get('msg').trim()){err.hidden=false;return}err.hidden=true;
+      if(!d.get('name').trim()||!d.get('phone').trim()||!d.get('msg').trim()){err.hidden=false;return}err.hidden=true;save(d,'consultation');
       var t='Namaste Satish Malhotra ji, I would like to book a consultation.\n\nType: '+d.get('type')+'\nName: '+d.get('name')+'\nPhone: '+d.get('phone')+'\nCity/Country: '+(d.get('place')||'-')+'\nMode: '+d.get('mode')+'\nPreferred date: '+(d.get('date')||'flexible')+' ('+d.get('time')+')'+(d.get('needy')?'\nNeeds FREE guidance (poor/needy family)':'')+'\n\nMatter:\n'+d.get('msg');
       if(b.dataset.via==='wa')window.open('https://wa.me/'+cf.dataset.wa+'?text='+encodeURIComponent(t),'_blank','noopener');
       else location.href='mailto:'+cf.dataset.to+'?subject='+encodeURIComponent('Consultation request – '+d.get('type'))+'&body='+encodeURIComponent(t)})})}

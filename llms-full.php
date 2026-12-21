@@ -1,4 +1,4 @@
-<?php require __DIR__.'/inc/config.php'; require __DIR__.'/inc/data.php'; header('Content-Type: text/plain; charset=utf-8'); ?>
+<?php require __DIR__.'/inc/config.php'; require __DIR__.'/inc/data.php'; require __DIR__.'/inc/posts.php'; $POSTS = get_posts(); header('Content-Type: text/plain; charset=utf-8'); ?>
 # Satish Malhotra – full reference (<?= SITE_URL ?>)
 Last updated: <?= SITE_UPDATED ?>. Source: the subject's own résumé and portfolio documents and press clippings. Experimental llms-full file.
 

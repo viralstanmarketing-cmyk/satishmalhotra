@@ -113,7 +113,7 @@ function page_end(){
     <div class="footer-links">
       <div><b>Explore</b><a href="/about">About</a><a href="/career">Police career</a><a href="/community">Community work</a><a href="/journey">My journey</a></div>
       <div><b>Resources</b><a href="/media">Press &amp; media</a><a href="/blogs">Blog</a><a href="/faq">FAQ</a><a href="/documents/Mr_Satish_Malhotra_Resume_1.pdf" download>Resume (PDF)</a></div>
-      <div><b>Trust</b><a href="/consultation">Book consultation</a><a href="/contact">Contact</a><a href="/editorial-policy">Editorial policy</a><a href="/privacy-policy">Privacy policy</a><a href="/terms">Terms &amp; disclaimer</a></div>
+      <div><b>Trust</b><a href="/consultation">Book consultation</a><a href="/reviews">Reviews &amp; write a review</a><a href="/contact">Contact</a><a href="/editorial-policy">Editorial policy</a><a href="/privacy-policy">Privacy policy</a><a href="/terms">Terms &amp; disclaimer</a></div>
     </div>
   </div>
   <div class="wrap footer-bottom"><span>© <?= date('Y') ?> Satish Malhotra. All rights reserved.</span><span>Website last updated <time datetime="<?= SITE_UPDATED ?>"><?= date('j F Y', strtotime(SITE_UPDATED)) ?></time> · <a href="/sitemap.xml">Sitemap</a> · <a href="/llms.txt">llms.txt</a></span></div>
