@@ -16,6 +16,7 @@ page_start([
       <h1>Satish Malhotra<strong>Experience in service. <em>Commitment to people.</em></strong></h1>
       <p class="lead">Around four decades in Punjab Police, a President’s Police Medal, and today a life given to community welfare, public guidance and grassroots leadership — with humility, justice and selfless service.</p>
       <div class="actions"><a class="btn btn-primary" href="/about">Know my story <span aria-hidden="true">→</span></a><a class="btn btn-ghost" href="/consultation">Free legal consultation</a></div>
+      <p class="hero-justice" style="margin-top:16px;font-weight:600;color:#0f5a3a">⚖ Need justice? Contact Satish Malhotra — advice is free. Call / WhatsApp <a href="tel:+919779691011">+91 97796 91011</a></p>
     </div>
     <div class="hero-art">
       <?= img('portrait.webp','Portrait of Satish Malhotra, Ex-ADCP Punjab Police, Ex-Spokesperson BJP Punjab and Ex-Karyakarni Punjab BJP, Ludhiana','',false) ?>
