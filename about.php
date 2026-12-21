@@ -36,6 +36,7 @@ page_hero('About me','A life shaped by <em>service and values.</em>','Satish Mal
     <p>Satish Malhotra was born in the sacred village of <strong>Hambowal (Bet)</strong>, near Machhiwara — a land blessed by the touch of the feet of the 10th Sikh Guru, Shri Guru Gobind Singh Ji, situated near the banks of the River Sutlej and linked with the historic message <em>“Mittar Pyare Nu Haal Mureedan Da Kehna.”</em></p>
     <p>Growing up in this spiritually and culturally rich environment kept him connected to the values of humility, justice and selfless service. He has been honoured with the title <strong>“Bet Da Puttar”</strong> (Son of the Bet).</p>
     <p>His father, <strong>Shri Hansraj Malhotra Ji</strong>, was widely known as <em>Baba Bohar</em> of the Bet area and was one of the region’s most respected personalities; village matters were often resolved within the community with fairness and understanding. His mother, <strong>Smt. Shanti Devi Ji</strong>, was deeply religious, performed Gurbani Path every morning and knew Shabads by heart — her devotion shaped his values and life journey.</p>
+    <p>In 1968 he joined the shakha in his own village, Hambowal (Bet), under the guidance of <strong>Master Sohanlal Ji</strong>. He then began connecting people from other communities with the morning shakha, bringing neighbours together in discipline, service and national feeling.</p>
   </div>
 </div></section>
 
