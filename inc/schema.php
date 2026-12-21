@@ -4,7 +4,7 @@ function schema_person(){
   return [
     '@type' => 'Person', '@id' => url('/#person'),
     'name' => 'Satish Malhotra',
-    'alternateName' => ['Satish Malhotra ADCP', 'Satish Malhotra Ludhiana', 'Bet Da Puttar'],
+    'alternateName' => ['Satish Malhotra ADCP', 'Satish Malhotra Ludhiana', 'Satish Malhotra Punjab Police', 'Satish Malhotra Ex ADCP Ludhiana', 'Satish Malhotra BJP Punjab', 'Satish Malhotra Hambowal', 'Bet Da Puttar'],
     'url' => url('/'),
     'image' => ['@type'=>'ImageObject','url'=>url('/assets/img/og-image.jpg'),'width'=>1200,'height'=>630],
     'description' => 'Satish Malhotra is a retired Additional Deputy Commissioner of Police (ADCP) of Punjab Police, former spokesperson and Karyakarni (executive) member of the Bharatiya Janata Party, Punjab, and a social worker from Ludhiana, Punjab, India.',
@@ -35,7 +35,7 @@ function schema_person(){
       "Chief Minister's Commendation – Dal Bazar fire rescue, Ludhiana (2015)",
       "Nominated by the Government of Punjab for the President's Police Medal for Gallantry",
     ],
-    'knowsAbout' => ['Punjab Police','Law and order','Criminal investigation','Public administration','Extradition','Community welfare','Rocball','Punjab (Majha, Malwa, Doaba)','Public grievance redressal'],
+    'knowsAbout' => ['Punjab Police','Law and order','Criminal investigation','Public administration','Extradition','Community welfare','Rocball','Punjab (Majha, Malwa, Doaba)','Public grievance redressal','Free legal guidance','Police procedure and FIR guidance','Community outreach','Ludhiana','NRI legal consultation'],
     'knowsLanguage' => ['pa','hi','en'],
     'sameAs' => [YT_URL, FB_URL],
     'mainEntityOfPage' => url('/about'),

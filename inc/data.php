@@ -80,6 +80,12 @@ $FAQS = [
   'Yes. He is a member of the Bharatiya Janata Party (BJP) in Punjab, a former BJP Punjab spokesperson and a former Karyakarni (executive) member of Punjab BJP. He mentors party workers and states that his public-service vision is inclusive of every religion, caste, profession and section of society.'],
  ['How can I contact Satish Malhotra?',
   'Phone or WhatsApp: +91 97796 91011. Email: malhotra0771@gmail.com. Location: Ludhiana, Punjab, India.'],
+ ['Who is Satish Malhotra, ex-ADCP of Punjab Police?',
+  'Satish Malhotra is a retired Additional Deputy Commissioner of Police (ADCP) from Punjab Police, Ludhiana, with about 40 years of service. He received the President’s Police Medal (2006) and is a former BJP Punjab spokesperson.'],
+ ['Which awards did Satish Malhotra receive in Punjab Police?',
+  'He received the President’s Police Medal (2006), the Rajiv Gandhi Award and a commendation for the Dal Bazar fire rescue, and carried out the first UK extradition by a Punjab Police officer.'],
+ ['Does Satish Malhotra give free legal advice in Ludhiana?',
+  'Yes. He offers free guidance to poor and needy families on police procedure, FIRs and legal steps. You can book a consultation at /consultation or call +91 97796 91011.'],
 ];
 
 $POSTS = require __DIR__.'/posts-static.php';  // fallback copy; live posts come from the database (see inc/posts.php)

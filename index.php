@@ -2,7 +2,7 @@
 require __DIR__.'/inc/layout.php'; require __DIR__.'/inc/data.php';
 $faqHome = array_slice($FAQS, 0, 6);
 page_start([
-  'title'=>'Satish Malhotra | Ex-ADCP Punjab Police & Ex-BJP Punjab Spokesperson',
+  'title'=>'Satish Malhotra Ludhiana | Ex-ADCP Punjab Police, Ex-BJP Spokesperson',
   'desc'=>'Official site of Satish Malhotra, retired ADCP Punjab Police, Ex-Spokesperson BJP Punjab and Ex-Karyakarni, Ludhiana. Career, awards, community work and free public guidance.',
   'path'=>'/','type'=>'profile','preload'=>'/assets/img/portrait.webp',
   'schema'=>[schema_service(), schema_faq($faqHome)],
