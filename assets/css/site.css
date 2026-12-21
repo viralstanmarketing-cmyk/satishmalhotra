@@ -206,3 +206,4 @@ form label{display:block;font-weight:600;font-size:14px;margin:0 0 6px}form inpu
 .site-footer .brand em:after{background:var(--tri)}.site-footer .brand small{color:#a9cdb9}.footer-links b:before{content:"";display:inline-block;width:18px;height:3px;background:var(--tri);margin-right:8px;vertical-align:middle;border-radius:2px}
 .wa-float{background:linear-gradient(135deg,#25d366,#128c7e)}
 @media(max-width:620px){.emblem{width:44px;height:44px}.brand em{font-size:17px}.hero-art:after{width:220px;height:220px}}
+.chip:nth-child(3){border-color:#9ccf94;color:var(--gr-d);background:#f0faee}.chip:nth-child(4){border-color:#b9c3ee;color:var(--chakra);background:#f1f3fd}

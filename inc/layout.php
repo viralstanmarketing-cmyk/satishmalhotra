@@ -106,7 +106,7 @@ function page_end(){
   <div class="wrap footer-main">
     <div class="footer-brand">
       <a class="brand" href="/" aria-label="Satish Malhotra – Home"><img class="emblem" src="/assets/logo-mark.svg" width="50" height="50" alt=""><em>Satish Malhotra<small>Ex-ADCP · Punjab Police</small></em></a>
-      <p>Ex-ADCP, Punjab Police · Ex-Spokesperson, BJP.<br>Public service, community welfare and free basic guidance from Ludhiana, Punjab.</p>
+      <p>Ex-ADCP, Punjab Police<br>Ex-Spokesperson, BJP Punjab · Ex-Karyakarni, Punjab BJP<br>Public service, community welfare and free basic guidance from Ludhiana, Punjab.</p>
       <address><a href="tel:<?= e($PROFILE['tel']) ?>"><?= e($PROFILE['phone']) ?></a><br><a href="mailto:<?= e($PROFILE['email']) ?>"><?= e($PROFILE['email']) ?></a><br><?= e($PROFILE['location']) ?></address>
       <p class="social"><a href="<?= e(YT_URL) ?>" target="_blank" rel="noopener me">YouTube</a><a href="<?= e(FB_URL) ?>" target="_blank" rel="noopener me">Facebook</a></p>
     </div>

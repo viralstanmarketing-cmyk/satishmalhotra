@@ -51,7 +51,7 @@ function gallery(array $items, $cls='gallery'){
 
 $FAQS = [
  ['Who is Satish Malhotra?',
-  'Satish Malhotra is a retired Additional Deputy Commissioner of Police (ADCP) of Punjab Police and a former spokesperson of the Bharatiya Janata Party (BJP), based in Ludhiana, Punjab. He served Punjab Police for around 40 years, retiring on 31 March 2016, and now works in community welfare and public guidance.'],
+  'Satish Malhotra is a retired Additional Deputy Commissioner of Police (ADCP) of Punjab Police and a former spokesperson and former Karyakarni (executive) member of the Bharatiya Janata Party (BJP) Punjab, based in Ludhiana, Punjab. He served Punjab Police for around 40 years, retiring on 31 March 2016, and now works in community welfare and public guidance.'],
  ['What was Satish Malhotra’s rank in Punjab Police?',
   'He rose to the rank of Additional Deputy Commissioner of Police (ADCP) and served as in-charge of several police stations, special units and CIA units during his career of around four decades.'],
  ['What awards has Satish Malhotra received?',
@@ -77,7 +77,7 @@ $FAQS = [
  ['What is Rocball and what is Satish Malhotra’s role in it?',
   'Rocball is a team sport played on roller skates with a ball. Satish Malhotra is President of the Rocball Association of Punjab and a member of the Federation of Rocball Association of India, where he promotes training programmes, youth participation and statewide events.'],
  ['Is Satish Malhotra associated with a political party?',
-  'Yes. He is a member of the Bharatiya Janata Party (BJP) in Punjab and a former party spokesperson. He mentors party workers and states that his public-service vision is inclusive of every religion, caste, profession and section of society.'],
+  'Yes. He is a member of the Bharatiya Janata Party (BJP) in Punjab, a former BJP Punjab spokesperson and a former Karyakarni (executive) member of Punjab BJP. He mentors party workers and states that his public-service vision is inclusive of every religion, caste, profession and section of society.'],
  ['How can I contact Satish Malhotra?',
   'Phone or WhatsApp: +91 97796 91011. Email: malhotra0771@gmail.com. Location: Ludhiana, Punjab, India.'],
 ];

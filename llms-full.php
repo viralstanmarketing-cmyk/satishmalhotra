@@ -3,7 +3,7 @@
 Last updated: <?= SITE_UPDATED ?>. Source: the subject's own résumé and portfolio documents and press clippings. Experimental llms-full file.
 
 ## Summary
-Satish Malhotra (Ex-ADCP, Punjab Police; Ex-Spokesperson, BJP) lives in Ludhiana, Punjab, India. Phone/WhatsApp +91 97796 91011; email malhotra0771@gmail.com.
+Satish Malhotra (Ex-ADCP, Punjab Police; Ex-Spokesperson, BJP Punjab; Ex-Karyakarni, Punjab BJP) lives in Ludhiana, Punjab, India. Phone/WhatsApp +91 97796 91011; email malhotra0771@gmail.com.
 
 ## Biography
 Born in Hambowal (Bet), near Machhiwara, on the banks of the Sutlej; honoured with the title "Bet Da Puttar". Father: Shri Hansraj Malhotra Ji (known as Baba Bohar of the Bet area). Mother: Smt. Shanti Devi Ji. Education: Hambowal and Machhiwara (early); Arya College, Ludhiana; Punjabi University, Patiala (graduation); LLB, Dehradun.

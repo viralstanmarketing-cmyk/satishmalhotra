@@ -2,8 +2,8 @@
 require __DIR__.'/inc/layout.php'; require __DIR__.'/inc/data.php';
 $faqHome = array_slice($FAQS, 0, 6);
 page_start([
-  'title'=>'Satish Malhotra | Ex-ADCP Punjab Police & Ex-BJP Spokesperson',
-  'desc'=>'Official site of Satish Malhotra, retired ADCP Punjab Police and Ex-Spokesperson BJP, Ludhiana. Career, awards, community work and free public guidance.',
+  'title'=>'Satish Malhotra | Ex-ADCP Punjab Police & Ex-BJP Punjab Spokesperson',
+  'desc'=>'Official site of Satish Malhotra, retired ADCP Punjab Police, Ex-Spokesperson BJP Punjab and Ex-Karyakarni, Ludhiana. Career, awards, community work and free public guidance.',
   'path'=>'/','type'=>'profile','preload'=>'/assets/img/portrait.webp',
   'schema'=>[schema_service(), schema_faq($faqHome)],
 ]);
@@ -12,13 +12,13 @@ page_start([
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <p class="eyebrow"><i></i>Ludhiana · Punjab · India</p>
-      <div class="role"><span class="chip o">Ex-ADCP, Punjab Police</span><span class="chip">Ex-Spokesperson, BJP</span><span class="chip">Social Worker</span></div>
+      <div class="role"><span class="chip o">Ex-ADCP, Punjab Police</span><span class="chip">Ex-Spokesperson, BJP Punjab</span><span class="chip">Ex-Karyakarni, Punjab BJP</span><span class="chip">Social Worker</span></div>
       <h1>Satish Malhotra<strong>Experience in service. <em>Commitment to people.</em></strong></h1>
       <p class="lead">Around four decades in Punjab Police, a President’s Police Medal, and today a life given to community welfare, public guidance and grassroots leadership — with humility, justice and selfless service.</p>
       <div class="actions"><a class="btn btn-primary" href="/about">Know my story <span aria-hidden="true">→</span></a><a class="btn btn-ghost" href="/consultation">Free legal consultation</a></div>
     </div>
     <div class="hero-art">
-      <?= img('portrait.webp','Portrait of Satish Malhotra, Ex-ADCP Punjab Police and Ex-Spokesperson BJP, Ludhiana','',false) ?>
+      <?= img('portrait.webp','Portrait of Satish Malhotra, Ex-ADCP Punjab Police, Ex-Spokesperson BJP Punjab and Ex-Karyakarni Punjab BJP, Ludhiana','',false) ?>
       <div class="badge b1"><b>2006</b>President’s Police Medal<br>for Meritorious Service</div>
       <div class="badge b2"><b>2016</b>Rajiv Gandhi Award<br>New Delhi</div>
     </div>
@@ -46,7 +46,7 @@ page_start([
     <h2>A career built on <em>trust and responsibility.</em></h2>
   </div>
   <div class="rv">
-    <div class="answer"><p><strong>Satish Malhotra</strong> is a retired Additional Deputy Commissioner of Police (ADCP) of Punjab Police and a former spokesperson of the Bharatiya Janata Party (BJP), based in Ludhiana, Punjab. After around 40 years of service he retired on 31 March 2016 and now works in community welfare and public guidance.</p></div>
+    <div class="answer"><p><strong>Satish Malhotra</strong> is a retired Additional Deputy Commissioner of Police (ADCP) of Punjab Police and a former spokesperson and former Karyakarni (executive) member of the Bharatiya Janata Party (BJP) Punjab, based in Ludhiana, Punjab. After around 40 years of service he retired on 31 March 2016 and now works in community welfare and public guidance.</p></div>
     <p>Born in Hambowal (Bet), near Machhiwara, he is affectionately known as <em>“Bet Da Puttar”</em>. His life is guided by humility, justice, selfless service, public trust and national interest.</p>
     <a class="btn btn-ghost" href="/about">Read full biography →</a>
   </div>
@@ -59,7 +59,7 @@ page_start([
   <div class="cards c4">
     <article class="card rv"><div class="icon" aria-hidden="true">⚖</div><span class="n">01</span><h3>Public guidance</h3><p>Free basic legal and police-procedure guidance for the poor and needy, and personal direction for NRIs and families abroad.</p></article>
     <article class="card rv"><div class="icon" aria-hidden="true">♡</div><span class="n">02</span><h3>Community welfare</h3><p>Fifteen years beside the residents of Kusht Ashram, Ludhiana, plus COVID-19 relief for families left without support.</p></article>
-    <article class="card rv"><div class="icon" aria-hidden="true">★</div><span class="n">03</span><h3>Political leadership</h3><p>A BJP member and ex-spokesperson who mentors party workers and brings administrative discipline to grassroots work.</p></article>
+    <article class="card rv"><div class="icon" aria-hidden="true">★</div><span class="n">03</span><h3>Political leadership</h3><p>A BJP member, ex-spokesperson and ex-Karyakarni member of Punjab BJP who mentors party workers and brings administrative discipline to grassroots work.</p></article>
     <article class="card rv"><div class="icon" aria-hidden="true">⚑</div><span class="n">04</span><h3>Youth &amp; sports</h3><p>President of the Rocball Association of Punjab and Chairman &amp; Trustee of Veer Haqiqat Rai School, Ludhiana.</p></article>
   </div>
 </div></section>

@@ -2,7 +2,7 @@
 // ---- Site-wide configuration ----------------------------------------------
 define('SITE_URL', 'https://satishmalhotraofficial.in');   // canonical origin (no trailing slash)
 define('SITE_NAME', 'Satish Malhotra');
-define('SITE_TAGLINE', 'Ex-ADCP, Punjab Police · Ex-Spokesperson, BJP');
+define('SITE_TAGLINE', 'Ex-ADCP, Punjab Police · Ex-Spokesperson, BJP Punjab · Ex-Karyakarni, Punjab BJP');
 define('GA_ID', '');            // e.g. 'G-XXXXXXXXXX'  -> Google Analytics 4 is injected only when set
 define('GSC_VERIFY', '');       // Google Search Console HTML-tag verification token
 define('BING_VERIFY', '');      // Bing Webmaster Tools verification token

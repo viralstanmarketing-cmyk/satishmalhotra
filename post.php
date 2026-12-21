@@ -23,7 +23,7 @@ page_start(['title'=>(strlen($p['title'])>42 ? $p['title'] : $p['title'].' | Sat
 <section class="section"><div class="wrap"><article class="article">
   <?= img($p['img'],$p['imgalt'],'',false) ?>
   <?= $p['body'] ?>
-  <aside class="byline"><?= img('portrait.webp','Satish Malhotra') ?><p><strong>Satish Malhotra</strong> — Ex-ADCP, Punjab Police; Ex-Spokesperson, BJP. Based in Ludhiana. <a href="/about">About the author →</a></p></aside>
+  <aside class="byline"><?= img('portrait.webp','Satish Malhotra') ?><p><strong>Satish Malhotra</strong> — Ex-ADCP, Punjab Police; Ex-Spokesperson, BJP Punjab; Ex-Karyakarni, Punjab BJP. Based in Ludhiana. <a href="/about">About the author →</a></p></aside>
   <p class="disclaimer">General information only; not legal advice or a substitute for a practising advocate. See <a href="/terms">terms &amp; disclaimer</a>.</p>
   <h2>Keep reading</h2>
   <div class="cards"><?php foreach($POSTS as $s=>$o){ if($s===$slug) continue; ?><a class="post-card" href="/blog/<?= $s ?>"><div class="pc"><small><?= e($o['cat']) ?></small><h3><?= e($o['title']) ?></h3><span class="more">Read →</span></div></a><?php } ?></div>

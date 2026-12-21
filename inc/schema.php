@@ -7,8 +7,8 @@ function schema_person(){
     'alternateName' => ['Satish Malhotra ADCP', 'Satish Malhotra Ludhiana', 'Bet Da Puttar'],
     'url' => url('/'),
     'image' => ['@type'=>'ImageObject','url'=>url('/assets/img/og-image.jpg'),'width'=>1200,'height'=>630],
-    'description' => 'Satish Malhotra is a retired Additional Deputy Commissioner of Police (ADCP) of Punjab Police, former spokesperson of the Bharatiya Janata Party and a social worker from Ludhiana, Punjab, India.',
-    'jobTitle' => 'Former Additional Deputy Commissioner of Police (ADCP), Punjab Police',
+    'description' => 'Satish Malhotra is a retired Additional Deputy Commissioner of Police (ADCP) of Punjab Police, former spokesperson and Karyakarni (executive) member of the Bharatiya Janata Party, Punjab, and a social worker from Ludhiana, Punjab, India.',
+    'jobTitle' => ['Former Additional Deputy Commissioner of Police (ADCP), Punjab Police','Former Spokesperson, BJP Punjab','Former Karyakarni Member, Punjab BJP'],
     'gender' => 'Male',
     'nationality' => ['@type'=>'Country','name'=>'India'],
     'birthPlace' => ['@type'=>'Place','name'=>'Hambowal (Bet), near Machhiwara, Punjab, India'],
@@ -23,7 +23,7 @@ function schema_person(){
     'hasCredential' => ['@type'=>'EducationalOccupationalCredential','name'=>'LLB (Bachelor of Laws), Dehradun'],
     'worksFor' => ['@type'=>'Organization','name'=>'Punjab Police','description'=>'Served around 40 years; retired 31 March 2016'],
     'affiliation' => [
-      ['@type'=>'Organization','name'=>'Bharatiya Janata Party (BJP), Punjab'],
+      ['@type'=>'Organization','name'=>'Bharatiya Janata Party (BJP), Punjab','description'=>'Former spokesperson and former Karyakarni (executive) member'],
       ['@type'=>'Organization','name'=>'Veer Haqiqat Rai School, Ludhiana','description'=>'Chairman and Trustee'],
       ['@type'=>'Organization','name'=>'Rocball Association of Punjab','description'=>'President'],
       ['@type'=>'Organization','name'=>'Federation of Rocball Association of India','description'=>'Member'],
@@ -44,7 +44,7 @@ function schema_person(){
 function schema_website(){
   return [
     '@type'=>'WebSite','@id'=>url('/#website'),'url'=>url('/'),'name'=>'Satish Malhotra – Official Website',
-    'description'=>'Official website of Satish Malhotra, Ex-ADCP Punjab Police and Ex-Spokesperson BJP, Ludhiana.',
+    'description'=>'Official website of Satish Malhotra, Ex-ADCP Punjab Police, Ex-Spokesperson BJP Punjab and Ex-Karyakarni Punjab BJP, Ludhiana.',
     'inLanguage'=>'en-IN','publisher'=>['@id'=>url('/#person')],'about'=>['@id'=>url('/#person')],
   ];
 }

@@ -2,12 +2,12 @@
 require __DIR__.'/inc/layout.php'; require __DIR__.'/inc/data.php';
 $crumbs=[['About','/about']];
 page_start(['title'=>'About Satish Malhotra – Biography, Education & Values','desc'=>'Biography of Satish Malhotra: born in Hambowal (Bet), educated at Arya College and Punjabi University, 40 years in Punjab Police, now serving Ludhiana.','path'=>'/about','type'=>'profile','crumbs'=>$crumbs]);
-page_hero('About me','A life shaped by <em>service and values.</em>','Satish Malhotra is a respected public figure from Ludhiana, Punjab — a retired ADCP of Punjab Police, former BJP spokesperson and community servant.',$crumbs);
+page_hero('About me','A life shaped by <em>service and values.</em>','Satish Malhotra is a respected public figure from Ludhiana, Punjab — a retired ADCP of Punjab Police, former spokesperson and Karyakarni member of Punjab BJP, and community servant.',$crumbs);
 ?>
 <section class="section"><div class="wrap split top">
   <div class="rv"><?= img('portrait.webp','Satish Malhotra, Ex-ADCP Punjab Police','',true) ?></div>
   <div class="rv">
-    <div class="answer"><p><strong>Satish Malhotra</strong> is a retired Additional Deputy Commissioner of Police (ADCP) of Punjab Police, a former spokesperson of the Bharatiya Janata Party and a social worker from Ludhiana. He served Punjab Police with discipline, dedication and integrity for nearly four decades.</p></div>
+    <div class="answer"><p><strong>Satish Malhotra</strong> is a retired Additional Deputy Commissioner of Police (ADCP) of Punjab Police, a former spokesperson and former Karyakarni (executive) member of the Bharatiya Janata Party, Punjab, and a social worker from Ludhiana. He served Punjab Police with discipline, dedication and integrity for nearly four decades.</p></div>
     <h2 style="font-size:2rem;margin-bottom:14px">Professional summary</h2>
     <p>After his long and committed service in the police department, he is actively associated with the Bharatiya Janata Party (BJP) as a member. His journey reflects administrative experience, public welfare, justice, community service and a strong connection with people at the grassroots level.</p>
     <p>As an administrative officer he has an in-depth understanding of Punjab’s demographic, socio-cultural and regional dynamics across its three major regions — <strong>Majha, Malwa and Doaba</strong> — and of the sentiments, aspirations and traditions of the Punjabi people. This lets him approach public administration with cultural sensitivity and a people-centric perspective.</p>
@@ -24,7 +24,7 @@ page_hero('About me','A life shaped by <em>service and values.</em>','Satish Mal
     <dt>Rank</dt><dd>Additional Deputy Commissioner of Police (ADCP)</dd>
     <dt>Service</dt><dd>Around 40 years in Punjab Police; retired 31 March 2016</dd>
     <dt>Education</dt><dd>Arya College, Ludhiana · Punjabi University, Patiala (graduation) · LLB, Dehradun</dd>
-    <dt>Political affiliation</dt><dd>Bharatiya Janata Party (BJP), Punjab — former spokesperson</dd>
+    <dt>Political affiliation</dt><dd>Bharatiya Janata Party (BJP), Punjab — Ex-Spokesperson, BJP Punjab · Ex-Karyakarni Member, Punjab BJP</dd>
     <dt>Roles</dt><dd>Chairman &amp; Trustee, Veer Haqiqat Rai School · President, Rocball Association of Punjab · Member, Federation of Rocball Association of India</dd>
     <dt>Contact</dt><dd><a href="tel:<?= e($PROFILE['tel']) ?>"><?= e($PROFILE['phone']) ?></a> · <a href="mailto:<?= e($PROFILE['email']) ?>"><?= e($PROFILE['email']) ?></a></dd>
   </dl>
