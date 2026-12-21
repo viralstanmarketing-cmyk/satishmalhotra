@@ -1,0 +1,8 @@
+# cached feeds (re-created automatically)
+inc/cache/yt.xml
+inc/cache/fb.json
+# 60 MB portfolio PDF – not linked from the site; compress before adding
+documents/mr-satish-malhotra.pdf
+_t.html
+*.log
+.DS_Store
