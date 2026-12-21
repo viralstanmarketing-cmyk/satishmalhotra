@@ -10,6 +10,11 @@ RewriteCond %{HTTP_HOST} ^www\. [NC]
 RewriteCond %{HTTP_HOST} !^localhost [NC]
 RewriteRule ^ https://satishmalhotraofficial.in%{REQUEST_URI} [L,R=301]
 
+# MAINTENANCE MODE: active while the file maintenance.on exists in the web root (delete it to go live)
+RewriteCond %{DOCUMENT_ROOT}/maintenance.on -f
+RewriteCond %{REQUEST_URI} !^/(maintenance\.php|admin|assets/|favicon\.ico|b7e2c91d4f6a48e0a35d7c1f92e8b604\.txt) [NC]
+RewriteRule ^ /maintenance.php [L]
+
 # Old .php URLs -> clean URLs (301)
 RewriteCond %{THE_REQUEST} \s/+([a-z0-9-]+)\.php[\s?] [NC]
 RewriteCond %{REQUEST_URI} !^/(404|robots|sitemap|llms|llms-full)\.php [NC]

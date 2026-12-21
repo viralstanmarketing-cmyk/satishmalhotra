@@ -1,5 +1,6 @@
 <?php // Local dev router:  php -S localhost:8000 router.php   (mimics .htaccess)
 $u = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
+if (is_file(__DIR__.'/maintenance.on') && !preg_match('#^/(maintenance\.php|admin|assets/|favicon\.ico)#', $u)) { require __DIR__.'/maintenance.php'; return; }
 if ($u !== '/' && is_file(__DIR__ . $u)) return false;
 $map = ['/robots.txt'=>'robots.php','/sitemap.xml'=>'sitemap.php','/llms.txt'=>'llms.php','/llms-full.txt'=>'llms-full.php'];
 if (isset($map[$u])) { require __DIR__.'/'.$map[$u]; return; }
